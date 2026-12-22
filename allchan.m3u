@@ -9987,99 +9987,87 @@ https://tvr-moldova.lg.mncdn.com/tvrmoldova/smil:tvrmoldova.smil/chunklist.m3u8
 https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dIrKYH7.png"group-title="Monaco":http-user-agent="",Monaco Info (1080p)
 https://webtv.monacoinfo.com/live/prod/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/29.png"group-title="Mongolia":http-user-agent="",Aist Global
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Aist Global
 https://cdn4.skygo.mn/live/disk1/GlobalTV/HLSv3-FTA/GlobalTV.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/910.png"group-title="Mongolia":http-user-agent="",AsianBox
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",AsianBox
 https://cdn4.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8
 #EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Auto TV (720p)
 https://cdn4.skygo.mn/live/disk1/AutoTV/HLSv3-FTA/AutoTV.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/cj9SgUf.png"group-title="Mongolia":http-user-agent="",Bantan
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Bantan
 https://cdn4.skygo.mn/live/disk1/Popcorn/HLSv3-FTA/Popcorn.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/44.png"group-title="Mongolia":http-user-agent="",Bloomberg TV Mongolia HD (720p)
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Bloomberg TV Mongolia HD (720p)
 https://cdn4.skygo.mn/live/disk1/BloombergMon/HLSv3-FTA/BloombergMon.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/11.png"group-title="Mongolia":http-user-agent="",C1
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",C1
 https://cdn4.skygo.mn/live/disk1/C1/HLSv3-FTA/C1.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/7.png"group-title="Mongolia":http-user-agent="",Central HD
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Central HD
 https://cdn4.skygo.mn/live/disk1/Ekh_Oron/HLSv3-FTA/Ekh_Oron.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GztOajC.png"group-title="Mongolia":http-user-agent="",Channel 11
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Channel 11
 https://cdn4.skygo.mn/live/disk1/Channel11/HLSv3-FTA/Channel11.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/914.png"group-title="Mongolia":http-user-agent="",Cinema
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Cinema
 https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Ak6JAkX.png"group-title="Mongolia":http-user-agent="",CNBC MGL
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",CNBC MGL
 https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/701.png"group-title="Mongolia":http-user-agent="",DreamTV
-https://cdn4.skygo.mn/live/disk1/Dreambox/HLSv3-FTA/Dreambox.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/13.png"group-title="Mongolia":http-user-agent="",Eagle News HD
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Eagle News HD
 https://cdn4.skygo.mn/live/disk1/Eagle/HLSv3-FTA/Eagle.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/8.png"group-title="Mongolia":http-user-agent="",Education TV
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Education TV
 https://cdn4.skygo.mn/live/disk1/Education/HLSv3-FTA/Education.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/4a/ETV_Mongolia_logo.png/960px-ETV_Mongolia_logo.png"group-title="Mongolia":http-user-agent="",ETV
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",ETV
 https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/35.png"group-title="Mongolia":http-user-agent="",Gandan TV
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Gandan TV
 https://cdn4.skygo.mn/live/disk1/GTV/HLSv3-FTA/GTV.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Es5FX4z.png"group-title="Mongolia":http-user-agent="",Global TV
-https://cdn4.skygo.mn/live/disk1/GlobalTV/HLSv3-FTA/GlobalTV.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/z18PSIo.png"group-title="Mongolia":http-user-agent="",GTV
-https://cdn4.skygo.mn/live/disk1/GTV/HLSv3-FTA/GTV.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/N0hvnVRk/Screenshot-2026-10-19-at-09-32-28.png"group-title="Mongolia":http-user-agent="",Luxe TV Mongolia
-https://xykt-fix.github.io/channel/ottliv-038/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/12.png"group-title="Mongolia":http-user-agent="",Malchin TV
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Malchin TV
 https://cdn4.skygo.mn/live/disk1/Malchin/HLSv3-FTA/Malchin.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/5.png"group-title="Mongolia":http-user-agent="",MN25
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",MN25
 https://cdn4.skygo.mn/live/disk1/MN25/HLSv3-FTA/MN25.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RdRd0to.png"group-title="Mongolia":http-user-agent="",MNB HD
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",MNB HD
 https://cdn4.skygo.mn/live/disk1/MNB/HLSv3-FTA/MNB.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/22.png"group-title="Mongolia":http-user-agent="",MNB International
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",MNB International
 https://cdn4.skygo.mn/live/disk1/MNB_World/HLSv3-FTA/MNB_World.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/z854PC3.png"group-title="Mongolia":http-user-agent="",MNB Sport
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",MNB Sport
 https://live.mnb.mn/hls/mnb_sport.stream.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/23.png"group-title="Mongolia":http-user-agent="",MNB Гэр бүл
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",MNB Гэр бүл
 https://cdn4.skygo.mn/live/disk1/MNB_Family/HLSv3-FTA/MNB_Family.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/21.png"group-title="Mongolia":http-user-agent="",MNB Монголын Мэдээ
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",MNB Монголын Мэдээ
 https://cdn4.skygo.mn/live/disk1/MNB2/HLSv3-FTA/MNB2.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/25.png"group-title="Mongolia":http-user-agent="",MNC
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",MNC
 https://cdn4.skygo.mn/live/disk1/MNCTV/HLSv3-FTA/MNCTV.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/3.png"group-title="Mongolia":http-user-agent="",Mongol TV
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Mongol TV
 https://www.youtube.com/c/MONGOLTVnow/live"
 #EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Mongolia Music
 https://cdn4.skygo.mn/live/disk1/Khugjim/HLSv3-FTA/Khugjim.m3u8
-#EXTINF:-1 tvg-logo="https://new.skytel.mn/uploads/channel/mn-676145a957d06.jpeg"group-title="Mongolia":http-user-agent="",Mongolian Plus1
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Mongolian Plus1
 https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/VolumePlus.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/909.png"group-title="Mongolia":http-user-agent="",MovieBox
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",MovieBox
 https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/606.png"group-title="Mongolia":http-user-agent="",N Sports
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",N Sports
 https://cdn4.skygo.mn/live/disk1/ONTV/HLSv3-FTA/ONTV.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/10.png"group-title="Mongolia":http-user-agent="",NTV
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",NTV
 https://cdn4.skygo.mn/live/disk1/NTVHD/HLSv3-FTA/NTVHD.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/EzODUBO.png"group-title="Mongolia":http-user-agent="",ONTV
-https://cdn4.skygo.mn/live/disk1/ONTV/HLSv3-FTA/ONTV.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/OD7YKuz.jpeg"group-title="Mongolia":http-user-agent="",Parliament TV
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Parliament TV
 https://cdn4.skygo.mn/live/disk1/Parlament/HLSv3-FTA/Parlament.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/14.png"group-title="Mongolia":http-user-agent="",SBN
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",SBN
 https://cdn4.skygo.mn/live/disk1/SBN/HLSv3-FTA/SBN.m3u8
 #EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Seven Channel
 https://cdn4.skygo.mn/live/disk1/TV7/HLS-FTA/TV7.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/iBZVvtW.png"group-title="Mongolia":http-user-agent="",Soyon Geegerulch
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Soyon Geegerulch
 https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/HLSv3-FTA/SoyonGegeeruulegch.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/15.png"group-title="Mongolia":http-user-agent="",Star TV
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Star TV
 https://cdn4.skygo.mn/live/disk1/Star/HLSv3-FTA/Star.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/20.png"group-title="Mongolia":http-user-agent="",Suld TV
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Suld TV
 https://cdn4.skygo.mn/live/disk1/SuldTV/HLSv3-FTA/SuldTV.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/PJHIqkd.png"group-title="Mongolia":http-user-agent="",Tanin Mehehgui TV
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",Tanin Mehehgui TV
 https://cdn4.skygo.mn/live/disk1/TM/HLSv3-FTA/TM.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/17.png"group-title="Mongolia":http-user-agent="",TenGer TV (720p)
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",TenGer TV (720p)
 https://cdn4.skygo.mn/live/disk1/VTV/HLSv3-FTA/VTV.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/19.png"group-title="Mongolia":http-user-agent="",TM TV
-https://cdn4.skygo.mn/live/disk1/TM/HLSv3-FTA/TM.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/6.png"group-title="Mongolia":http-user-agent="",TV5
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",TV5
 https://cdn4.skygo.mn/live/disk1/TV5HD/HLSv3-FTA/TV5HD.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/18.png"group-title="Mongolia":http-user-agent="",TV8 HD
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",TV8 HD
 https://cdn4.skygo.mn/live/disk1/TV8HD/HLSv3-FTA/TV8HD.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/9.png"group-title="Mongolia":http-user-agent="",TV9
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",TV9
 https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/dIRMYYd.png"group-title="Mongolia":http-user-agent="",UBS (720p)
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",UBS (720p)
 https://cdn4.skygo.mn/live/disk1/UBSHD/HLSv3-FTA/UBSHD.m3u8
-#EXTINF:-1 tvg-logo="https://www.mongolsat.mn/assets/img/channel/28.png"group-title="Mongolia":http-user-agent="",UlZii
+#EXTINF:-1 tvg-logo=""group-title="Mongolia":http-user-agent="",UlZii
 https://cdn4.skygo.mn/live/disk1/UlziiTV/HLSv3-FTA/UlziiTV.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vTZjEC5.png"group-title="Montenegro":http-user-agent="",Radio televizija Rozaje (614p) [Not 24/7]
 https://glb.bozztv.com/glb/ssh101/tvrozaje/index.m3u8
@@ -10459,6 +10447,12 @@ http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqQgI
 http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqR25sVNOuyj97sUY8aJBFf4"
 #EXTINF:-1 tvg-logo="https://tvarenasport.mk/wp-content/themes/tvarenasport-mk/assets/channels/arena-m3.png"group-title="North Macedonia":http-user-agent="",Arena Sport Premium M3
 http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vgvje3t-Jiqa5d94ZBmKAqSVr5S9_a_TNo_sg7gE1yvH"
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2tFrjUz.png"group-title="North Macedonia":http-user-agent="",Cool TV
+https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4b9aZ9P.png"group-title="North Macedonia":http-user-agent="",Folk TV
+https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4U6Ju5G.png"group-title="North Macedonia":http-user-agent="",Jazz TV
+https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Qw7N3S2.png"group-title="North Macedonia":http-user-agent="",Kanal 5 (360p)
 https://s2.teve.mk/tvstanici/2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Logo_of_Kanal_5.svg/250px-Logo_of_Kanal_5.svg.png?utm_source=mk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"group-title="North Macedonia":http-user-agent="",Kanal 5 (teve)
@@ -10467,6 +10461,8 @@ https://teve.mk/tvstanici/2/chunks.m3u8
 https://teve.mk/tvstanici/2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Jpbqb3N.png"group-title="North Macedonia":http-user-agent="",Kanal 8 (1080p)
 https://tv.kanal8.mk/live/kanal8.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/B8iaejQ.png"group-title="North Macedonia":http-user-agent="",Love TV
+https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/JWHcGMX.png"group-title="North Macedonia":http-user-agent="",M»Net
 http://ares.mnet.mk/hls/mnet.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/O26HEyC.png"group-title="North Macedonia":http-user-agent="",M»Net Info
@@ -10489,18 +10485,10 @@ https://vod-c57.interspace.com/channel_abr/46/receiver/46_p4/chunks.m3u8
 https://teve.mk/tvstanici/mrt1_360p/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HCRZVVz/images-4.png"group-title="North Macedonia":http-user-agent="",MTM [Geo-blocked]
 https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(MTM)/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/2tFrjUz.png"group-title="North Macedonia":http-user-agent="",Nasa CoolTV
-https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4b9aZ9P.png"group-title="North Macedonia":http-user-agent="",Nasa FolkTV
-https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4U6Ju5G.png"group-title="North Macedonia":http-user-agent="",Nasa JazzTV
-https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/B8iaejQ.png"group-title="North Macedonia":http-user-agent="",Nasa LoveTV
-https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Y9miDQo.png"group-title="North Macedonia":http-user-agent="",Nasa RockTV
-https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9rB4VZy.png"group-title="North Macedonia":http-user-agent="",Nasa TV (1080p) [Not 24/7]
 https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Y9miDQo.png"group-title="North Macedonia":http-user-agent="",Rock TV
+https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pdobwKt.png"group-title="North Macedonia":http-user-agent="",Sitel (480p)
 http://51.178.133.43:8081/tvstanici/s1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Logo_of_Sitel.svg/250px-Logo_of_Sitel.svg.png?utm_source=mk.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"group-title="North Macedonia":http-user-agent="",Sitel (teve)
@@ -10511,8 +10499,6 @@ https://teve.mk/tvstanici/s1/playlist.m3u8
 https://skyfolk.mk/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ya5xpUL.png"group-title="North Macedonia":http-user-agent="",Sky Folk TV (720p) [Not 24/7]
 https://eu.live.skyfolk.mk/live.m3u8
-#EXTINF:-1 tvg-logo=""group-title="North Macedonia":http-user-agent="",Star Folk TV
-https://tv.starfolk.net/live/starfolk.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/01yz22a.png"group-title="North Macedonia":http-user-agent="",Star Plus Televizija (1080p) [Not 24/7]
 https://live.muzickatv.mk/live/StarMusic2.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/hk3lhuF.png"group-title="North Macedonia":http-user-agent="",Sutel TV [Geo-blocked]
@@ -12881,6 +12867,16 @@ https://de1.dstv.cx/RTSZivot/index.m3u8
 https://53be5ef2d13aa.streamlock.net/rtvbap/uzivo/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NpyRVyC.png"group-title="Serbia":http-user-agent="",RTV Novi Pazar
 https://tv.rtvnp.rs/stream.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/RTV%2021%20Sat.jpeg"group-title="Serbia":http-user-agent="",RTV21 Sat (Novosadska TV)
+https://rtv21.tv/api/live/cdn/rtv21/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CG44YT3.png"group-title="Serbia":http-user-agent="",RTVojvodine 1
+http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CG44YT3.png"group-title="Serbia":http-user-agent="",RTVojvodine 1 (rtmp)
+rtmp://212.200.230.50:1935/RTV/rtv1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/skpr66t.png"group-title="Serbia":http-user-agent="",RTVojvodine 2
+http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/skpr66t.png"group-title="Serbia":http-user-agent="",RTVojvodine 2 (rtmp)
+rtmp://212.200.230.50:1935/RTV/rtv2
 #EXTINF:-1 tvg-logo="https://i.imgur.com/lm9Fgsp.png"group-title="Serbia":http-user-agent="",Sandzak TV (576p)
 https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FPumwfg.png"group-title="Serbia":http-user-agent="",Sci Fi (Serbia)
